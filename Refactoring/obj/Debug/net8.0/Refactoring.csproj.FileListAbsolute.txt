@@ -12,3 +12,4 @@ C:\Users\Katya\source\repos\Refactoring\Refactoring\obj\Debug\net8.0\refint\Refa
 C:\Users\Katya\source\repos\Refactoring\Refactoring\obj\Debug\net8.0\Refactoring.pdb
 C:\Users\Katya\source\repos\Refactoring\Refactoring\obj\Debug\net8.0\Refactoring.genruntimeconfig.cache
 C:\Users\Katya\source\repos\Refactoring\Refactoring\obj\Debug\net8.0\ref\Refactoring.dll
+C:\Users\Katya\source\repos\Refactoring\Refactoring\obj\Debug\net8.0\Refactoring.sourcelink.json

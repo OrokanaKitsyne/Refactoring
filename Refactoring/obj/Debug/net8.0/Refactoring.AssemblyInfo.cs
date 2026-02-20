@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Refactoring")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8d13bd3b9085bc434fb942c71e836e21e7c2df1d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Refactoring")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Refactoring")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
