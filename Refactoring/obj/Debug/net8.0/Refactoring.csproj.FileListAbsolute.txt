@@ -1,0 +1,14 @@
+C:\Users\Katya\source\repos\Refactoring\Refactoring\bin\Debug\net8.0\Refactoring.exe
+C:\Users\Katya\source\repos\Refactoring\Refactoring\bin\Debug\net8.0\Refactoring.deps.json
+C:\Users\Katya\source\repos\Refactoring\Refactoring\bin\Debug\net8.0\Refactoring.runtimeconfig.json
+C:\Users\Katya\source\repos\Refactoring\Refactoring\bin\Debug\net8.0\Refactoring.dll
+C:\Users\Katya\source\repos\Refactoring\Refactoring\bin\Debug\net8.0\Refactoring.pdb
+C:\Users\Katya\source\repos\Refactoring\Refactoring\obj\Debug\net8.0\Refactoring.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Katya\source\repos\Refactoring\Refactoring\obj\Debug\net8.0\Refactoring.AssemblyInfoInputs.cache
+C:\Users\Katya\source\repos\Refactoring\Refactoring\obj\Debug\net8.0\Refactoring.AssemblyInfo.cs
+C:\Users\Katya\source\repos\Refactoring\Refactoring\obj\Debug\net8.0\Refactoring.csproj.CoreCompileInputs.cache
+C:\Users\Katya\source\repos\Refactoring\Refactoring\obj\Debug\net8.0\Refactoring.dll
+C:\Users\Katya\source\repos\Refactoring\Refactoring\obj\Debug\net8.0\refint\Refactoring.dll
+C:\Users\Katya\source\repos\Refactoring\Refactoring\obj\Debug\net8.0\Refactoring.pdb
+C:\Users\Katya\source\repos\Refactoring\Refactoring\obj\Debug\net8.0\Refactoring.genruntimeconfig.cache
+C:\Users\Katya\source\repos\Refactoring\Refactoring\obj\Debug\net8.0\ref\Refactoring.dll
